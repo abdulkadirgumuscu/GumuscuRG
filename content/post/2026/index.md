@@ -24,4 +24,4 @@ In 2026 our group published two journal papers, worked with Imperial College Lon
 **Next: glucose after meals.** The same meal can raise glucose differently from one person to another. Our new proposal would combine meal photos with glucose, activity, clinical and microbiome data from the open CGMacros dataset to predict individual responses.
 
 Thank you to our students, co-authors and partners. We wish you a happy 2027.
-![Infographic: AI for agriculture, energy and health, with one project from each area](infographic-2026.png)
+![Infographic: AI for agriculture, energy and health, with one project from each area](infographic-2026.jpg)
